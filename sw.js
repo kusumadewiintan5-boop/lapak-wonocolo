@@ -1,6 +1,6 @@
 // Service worker sederhana: menyimpan kerangka situs agar cepat dibuka
 // dan bisa dipasang sebagai aplikasi di layar HP. Data lapak tidak disimpan di sini.
-const CACHE = "lapak-wonocolo-v1";
+const CACHE = "lapak-wonocolo-v2";
 const SHELL = ["./", "index.html", "app.js", "config.js", "manifest.webmanifest", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", e => {

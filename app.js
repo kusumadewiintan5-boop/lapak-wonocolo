@@ -3,7 +3,7 @@
 "use strict";
 
 const KEL = ["Bendul Merisi","Jemur Wonosari","Margorejo","Sidosermo","Siwalankerto"];
-const KAT = ["Makanan","Minuman","Kue & Camilan","Kerajinan","Fashion","Jasa","Lainnya"];
+const KAT = ["Makanan","Minuman","Kue & Camilan","Kerajinan","Fashion","Jasa","Oleh-oleh","Lainnya"];
 const HUES = ["#1E6A4E","#C8412B","#2D7FB8","#B7791F","#7A4FA0","#2F7D7A","#9C4A6B"];
 const MAX_PRODUK = 60;
 const BUCKET = "produk";
